@@ -583,7 +583,7 @@ const huntingData = [
         stateName: "Colorado",
         residency: "Non-Resident",
         species: "Elk",
-        applicationDeadline: "Pending official 2027 announcement",
+        applicationDeadline: "April 6, 2027 - 8pm MDT",
         drawResults: "Pending official 2027 announcement"
     },
     {
@@ -591,7 +591,7 @@ const huntingData = [
         stateName: "Colorado",
         residency: "Resident",
         species: "Elk",
-        applicationDeadline: "Pending official 2027 announcement",
+        applicationDeadline: "April 6, 2027 - 8pm MDT",
         drawResults: "Pending official 2027 announcement"
     },
     {
@@ -599,7 +599,7 @@ const huntingData = [
         stateName: "Colorado",
         residency: "Non-Resident",
         species: "Deer",
-        applicationDeadline: "Pending official 2027 announcement",
+        applicationDeadline: "April 6, 2027 - 8pm MDT",
         drawResults: "Pending official 2027 announcement"
     },
     {
@@ -607,7 +607,7 @@ const huntingData = [
         stateName: "Colorado",
         residency: "Resident",
         species: "Deer",
-        applicationDeadline: "Pending official 2027 announcement",
+        applicationDeadline: "April 6, 2027 - 8pm MDT",
         drawResults: "Pending official 2027 announcement"
     },
     {
@@ -615,7 +615,7 @@ const huntingData = [
         stateName: "Colorado",
         residency: "Non-Resident",
         species: "Moose",
-        applicationDeadline: "Pending official 2027 announcement",
+        applicationDeadline: "April 6, 2027 - 8pm MDT",
         drawResults: "Pending official 2027 announcement"
     },
     {
@@ -623,7 +623,7 @@ const huntingData = [
         stateName: "Colorado",
         residency: "Resident",
         species: "Moose",
-        applicationDeadline: "Pending official 2027 announcement",
+        applicationDeadline: "April 6, 2027 - 8pm MDT",
         drawResults: "Pending official 2027 announcement"
     },
     {
@@ -631,7 +631,41 @@ const huntingData = [
         stateName: "Colorado",
         residency: "Non-Resident",
         species: "Bighorn Sheep-Rocky Mtn",
-        applicationDeadline: "Pending official 2027 announcement",
+        applicationDeadline: "April 6, 2027 - 8pm MDT",
+        drawResults: "Pending official 2027 announcement"
+    },
+
+    // Colorado 2027 secondary draw - dates set in Chapter W-2, section 206
+    {
+        state: "colorado",
+        stateName: "Colorado - Secondary Draw",
+        residency: "Resident",
+        species: "Deer",
+        applicationDeadline: "June 30, 2027 - 8pm MDT",
+        drawResults: "Pending official 2027 announcement"
+    },
+    {
+        state: "colorado",
+        stateName: "Colorado - Secondary Draw",
+        residency: "Non-Resident",
+        species: "Deer",
+        applicationDeadline: "June 30, 2027 - 8pm MDT",
+        drawResults: "Pending official 2027 announcement"
+    },
+    {
+        state: "colorado",
+        stateName: "Colorado - Secondary Draw",
+        residency: "Resident",
+        species: "Elk",
+        applicationDeadline: "June 30, 2027 - 8pm MDT",
+        drawResults: "Pending official 2027 announcement"
+    },
+    {
+        state: "colorado",
+        stateName: "Colorado - Secondary Draw",
+        residency: "Non-Resident",
+        species: "Elk",
+        applicationDeadline: "June 30, 2027 - 8pm MDT",
         drawResults: "Pending official 2027 announcement"
     },
 
@@ -641,7 +675,7 @@ const huntingData = [
         stateName: "Colorado",
         residency: "Resident",
         species: "Bighorn Sheep-Rocky Mtn",
-        applicationDeadline: "Pending official 2027 announcement",
+        applicationDeadline: "April 6, 2027 - 8pm MDT",
         drawResults: "Pending official 2027 announcement"
     },
 

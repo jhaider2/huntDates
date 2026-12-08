@@ -253,6 +253,16 @@ const huntingData = [
         drawResults: "Early March 2027 (exact date TBD)"
     },
 
+    {
+        state: "idaho",
+        stateName: "Idaho - General Season (Second Draw)",
+        residency: "Non-Resident",
+        species: "Whitetail Deer",
+        applicationOpens: "February 5, 2027",
+        applicationDeadline: "February 15, 2027",
+        drawResults: "Early March 2027 (exact date TBD)"
+    },
+
     // Idaho (Non-Resident) - Controlled Hunts
     {
         state: "idaho",
@@ -667,6 +677,24 @@ const huntingData = [
         species: "Elk",
         applicationDeadline: "June 30, 2027 - 8pm MDT",
         drawResults: "Pending official 2027 announcement"
+    },
+
+    // Oregon 2027 controlled spring black bear draw
+    {
+        state: "oregon",
+        stateName: "Oregon - Spring Bear",
+        residency: "Resident",
+        species: "Black Bear",
+        applicationDeadline: "February 10, 2027",
+        drawResults: "February 20, 2027"
+    },
+    {
+        state: "oregon",
+        stateName: "Oregon - Spring Bear",
+        residency: "Non-Resident",
+        species: "Black Bear",
+        applicationDeadline: "February 10, 2027",
+        drawResults: "February 20, 2027"
     },
 
     // Oregon (Non-Resident)

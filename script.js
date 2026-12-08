@@ -210,6 +210,7 @@ const huntingData = [
         stateName: "Idaho - General Season",
         residency: "Non-Resident",
         species: "Elk",
+        applicationOpens: "December 5, 2026",
         applicationDeadline: "December 15, 2026",
         drawResults: "Early January 2027 (exact date TBD)"
     },
@@ -218,6 +219,7 @@ const huntingData = [
         stateName: "Idaho - General Season",
         residency: "Non-Resident",
         species: "Deer",
+        applicationOpens: "December 5, 2026",
         applicationDeadline: "December 15, 2026",
         drawResults: "Early January 2027 (exact date TBD)"
     },
@@ -226,8 +228,29 @@ const huntingData = [
         stateName: "Idaho - General Season",
         residency: "Non-Resident",
         species: "Whitetail Deer",
+        applicationOpens: "December 5, 2026",
         applicationDeadline: "December 15, 2026",
         drawResults: "Early January 2027 (exact date TBD)"
+    },
+
+    // Idaho 2027 second nonresident general-tag application period
+    {
+        state: "idaho",
+        stateName: "Idaho - General Season (Second Draw)",
+        residency: "Non-Resident",
+        species: "Elk",
+        applicationOpens: "February 5, 2027",
+        applicationDeadline: "February 15, 2027",
+        drawResults: "Early March 2027 (exact date TBD)"
+    },
+    {
+        state: "idaho",
+        stateName: "Idaho - General Season (Second Draw)",
+        residency: "Non-Resident",
+        species: "Deer",
+        applicationOpens: "February 5, 2027",
+        applicationDeadline: "February 15, 2027",
+        drawResults: "Early March 2027 (exact date TBD)"
     },
 
     // Idaho (Non-Resident) - Controlled Hunts
@@ -628,24 +651,24 @@ const huntingData = [
         stateName: "Oregon",
         residency: "Non-Resident",
         species: "Elk",
-        applicationDeadline: "Pending official 2027 announcement",
-        drawResults: "Pending official 2027 announcement"
+        applicationDeadline: "May 15, 2027",
+        drawResults: "June 12, 2027"
     },
     {
         state: "oregon",
         stateName: "Oregon",
         residency: "Resident",
         species: "Elk",
-        applicationDeadline: "Pending official 2027 announcement",
-        drawResults: "Pending official 2027 announcement"
+        applicationDeadline: "May 15, 2027",
+        drawResults: "June 12, 2027"
     },
     {
         state: "oregon",
         stateName: "Oregon",
         residency: "Non-Resident",
         species: "Deer",
-        applicationDeadline: "Pending official 2027 announcement",
-        drawResults: "Pending official 2027 announcement"
+        applicationDeadline: "May 15, 2027",
+        drawResults: "June 12, 2027"
     },
 
     // Kansas (Non-Resident)
@@ -654,8 +677,8 @@ const huntingData = [
         stateName: "Oregon",
         residency: "Resident",
         species: "Deer",
-        applicationDeadline: "Pending official 2027 announcement",
-        drawResults: "Pending official 2027 announcement"
+        applicationDeadline: "May 15, 2027",
+        drawResults: "June 12, 2027"
     },
 
     // Kansas (Non-Resident)
@@ -857,6 +880,7 @@ const huntingData = [
         stateName: "Utah",
         residency: "Resident",
         species: "Sportsman Permits",
+        applicationOpens: "October 20, 2026",
         applicationDeadline: "November 10, 2026 - 11pm MST",
         drawResults: "November 19, 2026"
     }
